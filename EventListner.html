@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Event Listener Example</title>
+  </head>
+  <body>
+    <button id="submit-btn">Submit</button>
+
+    <script>
+      const btn = document.querySelector("#submit-btn");
+      btn.addEventListener("click", (event) => {
+        console.log("User clicked:", event.target);
+      });
+    </script>
+  </body>
+</html>

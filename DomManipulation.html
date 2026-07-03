@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM Manipulation Example</title>
+    <style>
+      .box {
+        padding: 20px;
+        background-color: lightblue;
+        border: 1px solid blue;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <script>
+      // Creating and adding an element
+      const container = document.getElementById("app");
+      const newElement = document.createElement("div");
+      newElement.textContent = "Hello, World!";
+      newElement.className = "box";
+      container.appendChild(newElement);
+
+      // Updating an element
+      // Note: We use the existing reference 'newElement'
+      // or query the selector as in your example
+      const el = document.querySelector(".box");
+      el.textContent = "Updated Content";
+
+      // Removing an element (Uncomment the line below to see it disappear!)
+      // el.remove();
+    </script>
+  </body>
+</html>
