@@ -15,14 +15,19 @@
   </head>
   <body>
     <div id="app"></div>
+    <div id="pasan"></div>
 
     <script>
       // Creating and adding an element
       const container = document.getElementById("app");
+      const pasan = document.getElementById("pasan");
       const newElement = document.createElement("div");
+      const newElement1 = document.createElement("P");
+      newElement1.textContent = "Hello, Pasan!";
       newElement.textContent = "Hello, World!";
       newElement.className = "box";
       container.appendChild(newElement);
+      pasan.appendChild(newElement1);
 
       // Updating an element
       // Note: We use the existing reference 'newElement'
